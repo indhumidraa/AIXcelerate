@@ -369,9 +369,7 @@ if REAL:
     print("1901-1915:", round(india.loc[1901:1915].mean()), "mm | 1916-1930:", round(india.loc[1916:1930].mean()), "mm")
 
 """**What was wrong, and how I found it:**  1. Y-axis starts above zero, exaggerating differences.
-2. Bright red colour makes the chart look alarming.
-3. The title is exaggerated with unnecessary exclamation marks.
-4. Decade labels do not show the complete year range.
+2. Decade labels do not show the complete year range.
 
 ---
 ## Scoreboard
